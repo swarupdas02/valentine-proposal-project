@@ -124,10 +124,10 @@ export default function Home() {
 
                 }}
                 style={{ transform: `scale(${yesScale})` }}
-                className="transition-all duration-300 px-12 py-5 text-xl font-semibold rounded-full 
+                className={`transition-all duration-300 px-12 py-5 text-xl font-semibold rounded-full 
                 bg-blue-600 text-white shadow-xl
                 hover:bg-blue-700 hover:shadow-blue-400/50
-                hover:scale-110 active:scale-95"
+                hover:scale-110 active:scale-95`}
               >
                 Yes 💙
               </button>
@@ -140,9 +140,9 @@ export default function Home() {
                   top: `${noPosition.top}%`,
                   left: `${noPosition.left}%`,
                 }}
-                className="px-8 py-3 text-lg font-semibold rounded-full 
+                className={`px-8 py-3 text-lg font-semibold rounded-full 
                 bg-white text-blue-600 shadow-lg border border-blue-200
-                transition-all duration-300 hover:bg-blue-100"
+                transition-all duration-300 hover:bg-blue-100`}
               >
                 No 🙈
               </button>
